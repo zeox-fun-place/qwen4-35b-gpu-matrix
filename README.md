@@ -9,6 +9,15 @@ and a Secure-Boot/MOK `turing_unlock` kernel-module A/B.
 Seven full battery runs (2026-12-28 → 2026-12-29), six arms each, 54-prompt quality
 suite + three perf scenarios, engine pinned to Strata 0.1.94 throughout.
 
+## The rig
+
+![The rig during the matrix runs](assets/rig.jpg)
+
+*The rig during the matrix runs — the lip balm wedged between the cards is a thermal
+shim born of necessity; it has since been replaced with a more suitable material.*
+
+Photo © Braming — licensed CC BY 4.0.
+
 ## Verdicts at a glance (single-stream decode, tok/s)
 
 | # | Verdict |
