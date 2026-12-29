@@ -11,7 +11,7 @@
 
 ## 1. Configurations
 
-Hardware: ASUS TUF GAMING B450-PLUS II (**2 cards max** — operator constraint), Ryzen 9
+Hardware: MSI MPG X570S EDGE MAX WIFI (**2 cards max** — operator constraint), Ryzen 9
 5900X, 62 GiB, PSU AX1000 (worst case ≈ 850–880 W observed within spec, no throttling,
 65 °C). Direct CPU slot = Gen3 x16 (~13.1 GB/s probe); bridge-chain slot = Gen3 x4
 (~3.4 GB/s). P2P unsupported (topo PHB). The 22 GB card is a modded RTX 2080 Ti
