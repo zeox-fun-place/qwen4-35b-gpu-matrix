@@ -3,6 +3,7 @@
 Controlled A/B benchmark battery + verdict memos comparing six quantization variants of
 **Qwen4-35B-A3B** across heterogeneous GPU combinations on a two-slot AM4 workstation
 (ASUS TUF GAMING B450-PLUS II, Ryzen 9 5900X), including a **modded 22 GB RTX 2080 Ti**
+([origin video: *I Bought Another RAM Modded GPU From Aliexpress*](https://www.youtube.com/watch?v=_E6DfQa-nAY))
 and a Secure-Boot/MOK `turing_unlock` kernel-module A/B.
 
 Seven full battery runs (2026-12-28 → 2026-12-29), six arms each, 54-prompt quality
